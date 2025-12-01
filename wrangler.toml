@@ -1,0 +1,12 @@
+name = "s3-compatible-uploader-workers"
+compatibility_date = "2023-12-01"
+
+[vars]
+MINIO_ENDPOINT = "your-s3-enpoint"
+MINIO_REGION = "us-east-1"
+MINIO_ACCESS_KEY = "your-s3-access-key"
+MINIO_SECRET_KEY = "your-s3-secret-key"
+MINIO_BUCKET = "your bucket"
+
+PRIVATE_BUCKET = "0"
+AUTH_KEY_SECRET = "change-me"
